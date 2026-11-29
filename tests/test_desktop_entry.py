@@ -6,7 +6,7 @@ import sys
 import pytest
 
 
-@pytest.mark.skipif(os.name!='nt',reason='Windows desktop launcher')
+@pytest.mark.skipif(sys.platform not in ('win32', 'darwin'), reason='Native desktop entry')
 def test_clean_desktop_entry_loads_login_with_wealth_module(tmp_path):
     root=Path(__file__).resolve().parents[1]
     probe=tmp_path/'entry_probe.py'
@@ -26,13 +26,15 @@ def execute(app):
     return original()
 def startup_failure(*args):
     raise RuntimeError('Desktop entry failed')
-ctypes.windll.user32.MessageBoxW=startup_failure
+if sys.platform == 'win32':
+    ctypes.windll.user32.MessageBoxW=startup_failure
 QApplication.exec=execute
 entry()
 assert seen
 ''',encoding='utf-8')
     env={k:v for k,v in os.environ.items() if not k.startswith('BANKAGENT_') and k!='PYTHONPATH'}
-    env.update(QT_QPA_PLATFORM='offscreen',BANKAGENT_DB_PATH=str(tmp_path/'entry.sqlite3'))
+    env.update(QT_QPA_PLATFORM='cocoa' if sys.platform == 'darwin' else 'offscreen',
+               BANKAGENT_DB_PATH=str(tmp_path/'entry.sqlite3'))
     result=subprocess.run([sys.executable,str(probe),str(root/'desktop'/'app.py')],cwd=tmp_path,
                           env=env,capture_output=True,text=True,timeout=30)
     assert result.returncode==0,result.stdout+result.stderr

@@ -140,5 +140,5 @@ def test_desktop_entry_reopens_same_ledger(tmp_path, monkeypatch):
     if hasattr(ctypes, 'windll'):
         monkeypatch.setattr(ctypes.windll.user32, 'MessageBoxW', lambda *a: pytest.fail(a[1]))
     for _ in range(2):
-        entry.main()
+        assert entry.main() is None
         assert original.read_bytes() == before

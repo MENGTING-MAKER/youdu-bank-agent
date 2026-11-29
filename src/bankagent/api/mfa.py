@@ -1,10 +1,10 @@
 """Customer TOTP enrollment and one-use authorization; never part of model state."""
 import ctypes
-from ctypes import wintypes
 import hmac
 import os
 import re
 import secrets
+import sys
 
 import pyotp
 
@@ -12,9 +12,13 @@ from bankagent.api.contracts import ApiError
 
 
 def protect(value, *, decrypt=False):
-    """Windows current-user DPAPI, without a plaintext or machine-wide fallback."""
+    """Protect a local TOTP seed using the current OS user's credential store."""
+    if sys.platform == 'darwin':
+        from bankagent.api.macos_mfa import protect as macos_protect
+        return macos_protect(value, decrypt=decrypt)
     if os.name != 'nt':
-        raise ApiError('MFA_UNAVAILABLE', '此版本的验证器密钥保护需要Windows。', 409)
+        raise ApiError('MFA_UNAVAILABLE', '验证器密钥保护需要 Windows 或 macOS。', 409)
+    from ctypes import wintypes
     class Blob(ctypes.Structure):
         _fields_ = [('size', wintypes.DWORD), ('data', ctypes.POINTER(ctypes.c_ubyte))]
     buffer = ctypes.create_string_buffer(value)

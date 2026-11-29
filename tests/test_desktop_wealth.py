@@ -1,6 +1,7 @@
 """Native Qt controls against a real local HTTP service and isolated SQLite."""
 import time
 import os
+import sys
 import pytest
 from desktop.app import LocalService
 from test_desktop import offline_env
@@ -101,7 +102,7 @@ def test_wealth_controls_purchase_redeem_and_restart_view(tmp_path,monkeypatch):
         service.close()
 
 
-@pytest.mark.skipif(os.name!='nt',reason='Local DPAPI authenticator')
+@pytest.mark.skipif(sys.platform not in ('win32', 'darwin'), reason='Requires OS key protection')
 def test_authenticated_wealth_controls_remain_visible_after_red_approval(tmp_path):
     from scripts.audit_wealth import run
     report=run(tmp_path/'audit')
