@@ -1,6 +1,5 @@
 """Native Qt controls against a real local HTTP service and isolated SQLite."""
 import time
-import os
 import sys
 import pytest
 from desktop.app import LocalService

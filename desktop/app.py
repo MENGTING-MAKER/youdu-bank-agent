@@ -34,9 +34,14 @@ def desktop_environment():
     env['BANKAGENT_DEMO_ALLOW_LAN'] = '0'
     if not env.get('BANKAGENT_DB_PATH'):
         base = Path(env.get('LOCALAPPDATA') or (Path.home() / '.local' / 'share'))
-        if sys.platform == 'darwin' and not (base / 'BankAgent' / 'bankagent.sqlite3').exists():
-            base = Path.home() / 'Library' / 'Application Support'
-        env['BANKAGENT_DB_PATH'] = str(base / 'BankAgent' / 'bankagent.sqlite3')
+        ledger = Path('BankAgent') / 'bankagent.sqlite3'
+        path = base / ledger
+        if sys.platform == 'darwin':
+            mac_path = Path.home() / 'Library' / 'Application Support' / ledger
+            # Respect a ledger created by manually starting the previous Python entry.
+            if mac_path.exists() or not path.exists():
+                path = mac_path
+        env['BANKAGENT_DB_PATH'] = str(path)
     return env
 
 
