@@ -1,0 +1,26 @@
+name: macOS desktop
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  desktop:
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [macos-15, macos-15-intel]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install desktop dependencies
+        run: bash scripts/setup-macos.sh
+      - name: Check launcher and run desktop and banking tests
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: |
+          ./start-desktop.command --help
+          .venv/bin/python -m pytest -q
+          .venv/bin/python scripts/smoke_api.py

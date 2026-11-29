@@ -132,4 +132,4 @@ def test_formal_entry_requires_login(tmp_path, monkeypatch):
     import ctypes
     if hasattr(ctypes,'windll'):
         monkeypatch.setattr(ctypes.windll.user32,'MessageBoxW',lambda *a: (_ for _ in ()).throw(AssertionError(a[1])))
-    entry.main()
+    assert entry.main() is None

@@ -10,6 +10,25 @@ from desktop.startup import StartupError, prepare_database
 from test_desktop import offline_env
 
 
+def test_mac_default_preserves_an_existing_ledger(tmp_path, monkeypatch):
+    from desktop import app
+    monkeypatch.setattr(app.sys, 'platform', 'darwin')
+    monkeypatch.setattr(Path, 'home', lambda: tmp_path)
+    monkeypatch.delenv('LOCALAPPDATA', raising=False)
+    filename = Path('BankAgent/bankagent.sqlite3')
+    current = tmp_path / 'Library/Application Support' / filename
+    old = tmp_path / '.local/share' / filename
+    assert app.desktop_environment()['BANKAGENT_DB_PATH'] == str(current)
+    old.parent.mkdir(parents=True)
+    old.touch()
+    assert app.desktop_environment()['BANKAGENT_DB_PATH'] == str(old)
+    current.parent.mkdir(parents=True)
+    current.touch()
+    assert app.desktop_environment()['BANKAGENT_DB_PATH'] == str(current)
+    monkeypatch.setenv('BANKAGENT_DB_PATH', str(tmp_path / 'custom.sqlite3'))
+    assert app.desktop_environment()['BANKAGENT_DB_PATH'] == str(tmp_path / 'custom.sqlite3')
+
+
 def test_unwritable_directory_stops_before_spawn(tmp_path, monkeypatch):
     import desktop.startup as startup
     import desktop.app as entry
@@ -140,5 +159,5 @@ def test_desktop_entry_reopens_same_ledger(tmp_path, monkeypatch):
     if hasattr(ctypes, 'windll'):
         monkeypatch.setattr(ctypes.windll.user32, 'MessageBoxW', lambda *a: pytest.fail(a[1]))
     for _ in range(2):
-        entry.main()
+        assert entry.main() is None
         assert original.read_bytes() == before

@@ -142,7 +142,7 @@ class BankWindow(QMainWindow):
         row.addWidget(self.submit)
         layout.addLayout(row)
         layout.addWidget(QLabel('本地模拟银行 · 账目保存在本机 · 聊天与待确认操作不跨重启保留'))
-        self.setStyleSheet('''QWidget {font-family: "Microsoft YaHei"; font-size: 14px;
+        self.setStyleSheet('''QWidget {font-family: "Microsoft YaHei", "PingFang SC"; font-size: 14px;
             color: #203348; background: #f2f5f8;} QLabel#heading {font-size: 25px; font-weight: bold;}
             QPlainTextEdit,QLineEdit {background:white; border:1px solid #d3dee8; border-radius:8px; padding:12px;}
             QPushButton {background:#176f69; color:white; border:0; border-radius:6px; padding:10px 18px;}

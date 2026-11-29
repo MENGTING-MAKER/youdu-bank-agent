@@ -1,4 +1,4 @@
-"""Windows desktop entry; the local service lives only as long as its window."""
+"""Native desktop entry; the local service lives only as long as its window."""
 import argparse
 import json
 import os
@@ -34,7 +34,14 @@ def desktop_environment():
     env['BANKAGENT_DEMO_ALLOW_LAN'] = '0'
     if not env.get('BANKAGENT_DB_PATH'):
         base = Path(env.get('LOCALAPPDATA') or (Path.home() / '.local' / 'share'))
-        env['BANKAGENT_DB_PATH'] = str(base / 'BankAgent' / 'bankagent.sqlite3')
+        ledger = Path('BankAgent') / 'bankagent.sqlite3'
+        path = base / ledger
+        if sys.platform == 'darwin':
+            mac_path = Path.home() / 'Library' / 'Application Support' / ledger
+            # Respect a ledger created by manually starting the previous Python entry.
+            if mac_path.exists() or not path.exists():
+                path = mac_path
+        env['BANKAGENT_DB_PATH'] = str(path)
     return env
 
 
@@ -163,7 +170,8 @@ def main():
             ctypes.windll.shell32.SetCurrentProcessExplicitAppUserModelID('Youdu.BankAgent.Desktop')
         app = QApplication(sys.argv[:1])
         from PySide6.QtGui import QIcon
-        app.setWindowIcon(QIcon(str(ROOT / 'desktop' / 'assets' / 'youdu-app.ico')))
+        icon = 'youdu.png' if sys.platform == 'darwin' else 'youdu-app.ico'
+        app.setWindowIcon(QIcon(str(ROOT / 'desktop' / 'assets' / icon)))
         url = service.start()
         if not args.demo:
             from desktop.login import LoginWindow
@@ -180,14 +188,17 @@ def main():
         app.exec()
     except Exception as exc:
         # Provider exceptions and URLs can contain secrets; never show raw errors.
-        import ctypes
-        ctypes.windll.user32.MessageBoxW(
-            0, str(exc) if isinstance(exc, StartupError) else
-            str(StartupError('DEPENDENCY' if isinstance(exc, ImportError) else 'SERVICE')),
-            '有度 · 启动失败', 0x10)
+        message = str(exc) if isinstance(exc, StartupError) else str(
+            StartupError('DEPENDENCY' if isinstance(exc, ImportError) else 'SERVICE'))
+        if sys.platform == 'win32':
+            import ctypes
+            ctypes.windll.user32.MessageBoxW(0, message, '有度 · 启动失败', 0x10)
+        else:
+            print(message, file=sys.stderr)
+        return 1
     finally:
         service.close()
 
 
 if __name__ == '__main__':
-    main()
+    sys.exit(main())

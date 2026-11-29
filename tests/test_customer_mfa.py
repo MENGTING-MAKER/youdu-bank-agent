@@ -1,6 +1,6 @@
 import secrets
 import sqlite3
-import os
+import sys
 
 import pytest
 from fastapi.testclient import TestClient
@@ -16,7 +16,7 @@ from test_api_http import result, chat
 from test_funds_chain import select
 from mfa_support import bind, authorize
 
-pytestmark = pytest.mark.skipif(os.name != 'nt', reason='Current-user Windows DPAPI integration')
+pytestmark = pytest.mark.skipif(sys.platform not in ('win32', 'darwin'), reason='Requires OS key protection')
 
 
 def setup(c, funding='3000'):
@@ -141,10 +141,13 @@ def test_ai_batch_mfa_atomic_failure_and_success(tmp_path):
         assert len(receipts)==2
 
 
-def test_dpapi_and_same_grant_retry_does_not_authorize_another_operation(tmp_path):
+def test_secret_protection_and_same_grant_retry_does_not_authorize_another_operation(tmp_path):
     value=secrets.token_bytes(32)
     encrypted=protect(value)
     assert encrypted!=value and protect(encrypted,decrypt=True)==value
+    with pytest.raises(ApiError) as error:
+        protect(encrypted[:len(encrypted)//2], decrypt=True)
+    assert error.value.code == 'MFA_UNAVAILABLE'
     with TestClient(create_app(database_path=tmp_path/'grant.sqlite3',local_login=True),base_url='http://localhost') as c:
         a,password,_,_,_,_=setup(c)
         generator,clock,code=bind(c,a,password)

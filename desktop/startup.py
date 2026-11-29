@@ -11,7 +11,7 @@ MESSAGES = {
     'DATA_BUSY': '账本正被其他程序占用。请结束占用后重新打开。',
     'DATA_FULL': '保存账本所需的磁盘空间不足。请释放空间后重新打开。',
     'MODEL_CONFIG': '模型配置不完整或无效。请检查 BANKAGENT_MODEL_* 环境变量。',
-    'DEPENDENCY': '启动依赖缺失或无法加载。请运行 scripts/setup-desktop.ps1 后重试。',
+    'DEPENDENCY': '启动依赖缺失或无法加载。请按 README 中对应系统的步骤重新安装依赖。',
     'TIMEOUT': '本地服务启动超时。请关闭本次应用后重试。',
     'SERVICE': '本地服务启动失败。请检查应用依赖与本机服务环境。',
 }

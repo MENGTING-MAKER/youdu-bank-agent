@@ -1,4 +1,6 @@
 """Shared native desktop styles."""
+import sys
+
 STYLE = '''
 QWidget {font-family:"Microsoft YaHei UI","Microsoft YaHei","Noto Sans CJK SC";font-size:14px;color:#263d34;background:#f6f8f6;}
 QWidget#rail {background:#e7eeeb;} QWidget#rail QLabel {background:transparent;} QLabel#brand {font-size:23px;font-weight:700;}
@@ -132,6 +134,8 @@ QWidget {font-family:"Microsoft YaHei UI";}
 
 
 from pathlib import Path
+if sys.platform == 'darwin':
+    STYLE += 'QWidget {font-family:"PingFang SC";}'
 STYLE += 'QComboBox::down-arrow,QDateEdit::down-arrow {width:16px;height:16px;image:url("' + (Path(__file__).resolve().parent / 'assets/chevron-down.svg').as_posix() + '");}'
 STYLE += 'QFrame#ledgerSummary {border-image:url("' + (Path(__file__).resolve().parent / 'assets/summary-forest.svg').as_posix() + '") 0 0 0 0 stretch stretch;}'
 
@@ -147,5 +151,5 @@ def load_chinese_font():
     path = Path(os.environ.get('WINDIR', 'C:/Windows')) / 'Fonts/msyh.ttc'
     if path.exists():
         QFontDatabase.addApplicationFont(str(path))
-    QApplication.setFont(QFont('Microsoft YaHei UI',10))
+    QApplication.setFont(QFont('PingFang SC' if sys.platform == 'darwin' else 'Microsoft YaHei UI', 10))
     load_chinese_font.loaded = True

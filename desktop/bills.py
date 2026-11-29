@@ -249,7 +249,7 @@ class BillsPage(QWidget):
             if row['category']=='模拟入金': values[1]='模拟入金\n非真实存款'
             for col,value in enumerate(values):
                 item=QTableWidgetItem(value)
-                row_font=QFont('Microsoft YaHei UI'); row_font.setPixelSize(14); item.setFont(row_font)
+                row_font=self.table.font(); row_font.setPixelSize(14); item.setFont(row_font)
                 item.setToolTip(value if col!=1 else (row.get('counterparty_name') or row.get('merchant') or row['category']))
                 if col==2: item.setIcon(icon('incoming' if positive else 'outgoing' if row['kind']=='TRANSFER_OUT' else 'card',18,'#128247' if positive else '#e47724'))
                 if col==4:

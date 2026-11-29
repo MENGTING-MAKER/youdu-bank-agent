@@ -4,7 +4,24 @@
 
 ## 安装和启动
 
-运行环境：Windows、Python 3.10。前端测试需要 Node.js。首次安装需要网络。
+首次安装需要联网。运行桌面端只需 Python，运行前端测试还需要 Node.js。
+
+### macOS
+
+在 Mac 上安装 Python 3.11，在终端进入项目目录后执行：
+
+```bash
+bash scripts/setup-macos.sh
+./start-desktop.command
+```
+
+首次安装会创建项目专用的 `.venv`。之后可在 Finder 中双击 `start-desktop.command`。如果下载 ZIP 后脚本没有执行权限，可以运行 `bash start-desktop.command`。
+
+新账本默认保存在 `~/Library/Application Support/BankAgent/bankagent.sqlite3`。如需指定位置，在启动前设置 `BANKAGENT_DB_PATH`。绑定手机验证器时，有度通过当前用户的登录钥匙串保护动态码密钥；已在 Windows 上绑定的验证器只能在原 Windows 用户环境中使用。
+
+### Windows
+
+安装 Python 3.10。
 
 在本目录打开 PowerShell：
 
@@ -19,7 +36,17 @@
 
 ## 模型和账本配置
 
-在启动前设置环境变量。模型供应商应兼容工具调用接口，地址与模型名按实际配置填写：
+Mac 的默认终端 zsh 可以通过以下命令启用模型，地址和模型名请换成供应商提供的值。密钥在终端中隐藏输入，设置后请从同一终端启动。
+
+```zsh
+export BANKAGENT_MODEL_BASE_URL='供应商 API 地址'
+export BANKAGENT_MODEL_NAME='模型名称'
+read -rs 'BANKAGENT_MODEL_API_KEY?模型 API 密钥：' && echo
+export BANKAGENT_MODEL_API_KEY
+./start-desktop.command
+```
+
+Windows 用户可在 PowerShell 中设置环境变量。模型供应商应支持工具调用。
 
 ```powershell
 $env:BANKAGENT_DB_PATH = Join-Path $env:LOCALAPPDATA 'YouduCompetition\competition.sqlite3'
