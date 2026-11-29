@@ -1,0 +1,729 @@
+{
+  "commit": "ee642f8bb406ae23c88af7af47b7bf1855088e9a",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha256": "ace8b91350b377fb5009861f1e26d08eee0ad29cf2eea142b40a541161896674"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "d2fb4c853eed66ccecc7f5e62adda8b52020b3295b8b3f57e922d586a7989e55"
+    },
+    {
+      "path": "desktop/Launcher.cs",
+      "sha256": "5630f48df2017d4f9662b416a2b090955de3615515666c3a93e75c50239a9866"
+    },
+    {
+      "path": "desktop/app.py",
+      "sha256": "16184a4f646e6a13c36c4442edb775db790d2e9952e0405ca5ea38815d5c4fb8"
+    },
+    {
+      "path": "desktop/assets/chevron-down.svg",
+      "sha256": "033b9ad9cfa132219bb117cace9e47f429de3655f78cee005ce7acf1fcaef348"
+    },
+    {
+      "path": "desktop/assets/summary-forest.svg",
+      "sha256": "aa83d6ecc14b650b3f3f5f874b921ded9b30593e7b2e839dd48a3ac3001941e9"
+    },
+    {
+      "path": "desktop/assets/youdu-app.ico",
+      "sha256": "078393cc9ecd69b8935d37d11061ff690ab3de73ad07052e70de1208b651141f"
+    },
+    {
+      "path": "desktop/assets/youdu-brand.svg",
+      "sha256": "7ab023f2cc4a8ad7e14c203d77d1408b605cb2cf39540606aaa36ba68a04f20b"
+    },
+    {
+      "path": "desktop/assets/youdu.png",
+      "sha256": "8e3fc58e1c660badb4a8fbf2956160fde93ceed63bd83f7329a4418639395bf5"
+    },
+    {
+      "path": "desktop/assistant_space.py",
+      "sha256": "a95c59525d12af33cfc2efc9f2bee1ab8749c9b47908c578f3eadb40609a5e42"
+    },
+    {
+      "path": "desktop/bills.py",
+      "sha256": "78406ecdb1e1aff5fe98c36fc809b1095872443bef839ebec5eeacb5a9e0091a"
+    },
+    {
+      "path": "desktop/chat.py",
+      "sha256": "be024fddf39f28b8c9df737dcb49244d005d3e73fc6736d8473d4054f1b7050b"
+    },
+    {
+      "path": "desktop/client.py",
+      "sha256": "19c53252198050e9de910853c10322a601363e5b92f252834d78efa3c7ffb89f"
+    },
+    {
+      "path": "desktop/decor.py",
+      "sha256": "347f4f0389f164dc3f499a28626b3a13efeb15730af3d0a64a374c7efc070974"
+    },
+    {
+      "path": "desktop/icons.py",
+      "sha256": "0fcfc5ba7773ac5d47eee7bcd8e89ae89a0f6ff24352ec9bee9c78b181ed6c89"
+    },
+    {
+      "path": "desktop/login.py",
+      "sha256": "839607313c7753eb5f12417f867cc1fcc8b9d24aef3cdc4a5ab0e55aaa41b400"
+    },
+    {
+      "path": "desktop/orb.py",
+      "sha256": "1a1b0c1b6fc51bb97ca79c4b8017e4f14270aa9bd3563aedaefa03a8001f9bbe"
+    },
+    {
+      "path": "desktop/preview.py",
+      "sha256": "a489fb48ca25260aa9e00d48192a36bc0f16d5f57f18a64ce9fe3b6c7487d5d1"
+    },
+    {
+      "path": "desktop/security.py",
+      "sha256": "d7ade3cbe633fc9bb7c4d0e58a290cc01ad365a2ab3f8eb2d69edd9ae9a2138d"
+    },
+    {
+      "path": "desktop/startup.py",
+      "sha256": "992d25ff350d4632a5492f0316d7716cacfeb8e9e2e835e4a43080f4080bcae2"
+    },
+    {
+      "path": "desktop/theme.py",
+      "sha256": "a553602fc51131bb77ae2b960cbf42573dbb6f1a58c7f2913a700d644d82dbd6"
+    },
+    {
+      "path": "desktop/wealth.py",
+      "sha256": "4d6a73fc00c5db74f1d4e639a8148a542f9c9237cb00afc676407c9851a1eccb"
+    },
+    {
+      "path": "desktop/wealth_chat.py",
+      "sha256": "8b59e4e64a04a1bb9f6f0a73bd89e64e9ec1a0fbeb093f3e724b115ae4073180"
+    },
+    {
+      "path": "desktop/wealth_disclosures.py",
+      "sha256": "46fdd88f12e72269021abb82da62a04e4c913258ba654d4306517d437ed36e00"
+    },
+    {
+      "path": "desktop/wealth_product_card.py",
+      "sha256": "ceff11daa328df53fb95845d69d53aabd7824143e35369a05d1a18df20b86dc8"
+    },
+    {
+      "path": "desktop/wealth_widgets.py",
+      "sha256": "e920fb094c1b977a38a5fe9a176dcc914d64566c9d01c37a75ae5418733fe3ab"
+    },
+    {
+      "path": "desktop/window.py",
+      "sha256": "da4794ebbbde6c906be7b1864e942633d67d64e588b6084077ce1fbb09b5aa3c"
+    },
+    {
+      "path": "docs/evidence/wealth-catalog-20261101/verified-products.json",
+      "sha256": "058464be1238b2e7c2aa9053ded7299e11774d50123ed065087ca0e2ef45a24d"
+    },
+    {
+      "path": "docs/evidence/wealth-yields-20261101/official-excerpts.json",
+      "sha256": "ca92a6ed702b64fd5e9e83b87a09721ccecaa48dfd9441784b80c385433b7214"
+    },
+    {
+      "path": "frontend/agent-client.mjs",
+      "sha256": "eaac8b17b27bf185ec51056b64eb19de08e7704f5535bc755bfc30912b8d1e07"
+    },
+    {
+      "path": "frontend/app.mjs",
+      "sha256": "5a69745ffe71e1fdf52f9cc69842b7640868662051e8a0886dae3551d0a5279a"
+    },
+    {
+      "path": "frontend/dev_app.py",
+      "sha256": "33a719b52090c12cbcc278b78c883d92d38867b289d68c83332bc2ad65652a78"
+    },
+    {
+      "path": "frontend/index.html",
+      "sha256": "35563d8f5056edbd8b7c38cc62650e76dba78f2a2b7e15f3e452aab235b04fc1"
+    },
+    {
+      "path": "frontend/tests/agent-client.test.mjs",
+      "sha256": "acc14afab52d5612bc264347c2f81ae6192bdc03cd7111b30cc0dd57e09b7757"
+    },
+    {
+      "path": "frontend/tests/card-workbench.test.mjs",
+      "sha256": "1f06135aa476bcf3746eb9079dbc0aae1736baa77de2ec9c80ae759256a530cf"
+    },
+    {
+      "path": "frontend/tests/helpers/workbench.mjs",
+      "sha256": "5188ed49e06f0e60139b7ca63a2919a2afc6f254cda37f6a9bb7a3fd2bdd66e2"
+    },
+    {
+      "path": "frontend/tests/view-model.test.mjs",
+      "sha256": "cd40937cc55716009d6ab865d0e032ee653baf0580e6761a0028a2f42b39d38a"
+    },
+    {
+      "path": "frontend/tests/workbench.test.mjs",
+      "sha256": "3db91bff6fc3b43aec809cf7462a07ff14933906e730379a2cd346b3f289d3e8"
+    },
+    {
+      "path": "frontend/view-model.mjs",
+      "sha256": "04988bb529b89e5417496f5511f782ec2e985d1f397c77242af3216aadd849fc"
+    },
+    {
+      "path": "frontend/workbench.css",
+      "sha256": "19902715c8ee9e886745a17f01fc00b6b2aede18cc8025d04855c81e29aaa7e6"
+    },
+    {
+      "path": "pytest.ini",
+      "sha256": "e5d0d1825c0820e5439a083d9aab83522504c62497ba965381e48799e5b06030"
+    },
+    {
+      "path": "requirements-desktop.txt",
+      "sha256": "3565e63fecc84c4bd58e494a0ecc3d97c7c84ee9448580eec14c24452650608a"
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "0ee6f90b85ed0a42c25ee3e47e06cde9f41167e6bb35594278123241f78cfafe"
+    },
+    {
+      "path": "scripts/audit_delivery_model.py",
+      "sha256": "ae574ca654e15bcd766cef1043a8a7557c1a9c494c0aa8c7679b739ab18912c2"
+    },
+    {
+      "path": "scripts/audit_submission.py",
+      "sha256": "3cb2d33d9a0afa06b142478e799b51c2ae377edcd5ddf9e5cdb2bd014c2918f2"
+    },
+    {
+      "path": "scripts/audit_wealth.py",
+      "sha256": "5d472fd552efaf11308a3d6a9b3d74ddba55bdfcb641aa8fc618831af99970e5"
+    },
+    {
+      "path": "scripts/audit_wealth_interview.py",
+      "sha256": "fa0f5c05ab96b4ba18c7ac5edac9d7e439d9a01bd16c0c91024e30398c4b7b85"
+    },
+    {
+      "path": "scripts/audit_wealth_recommendations.py",
+      "sha256": "93c209e4257d75f26601284986a4ac0637cf28a5353514d2e8d2593a3e906fcf"
+    },
+    {
+      "path": "scripts/build-app-icon.py",
+      "sha256": "54b689d1ab84f9c91df29bc7c1fb5f231046d9b210546913e8bc065eb57dceee"
+    },
+    {
+      "path": "scripts/build-desktop-launcher.ps1",
+      "sha256": "ec94b4086138130b0b98b4faa847fad47baeb694e2460957487f9e253a198bd0"
+    },
+    {
+      "path": "scripts/capture_assistant_space.py",
+      "sha256": "b85be5ea27b21a2795da55861a775f50777805e42d07b096df1c051ed29ad72d"
+    },
+    {
+      "path": "scripts/capture_bills_desktop.py",
+      "sha256": "bc54a789e792f8ea326fa522b02ed66620e8f5f1edd416f41f13fdb181653855"
+    },
+    {
+      "path": "scripts/capture_desktop_preview.py",
+      "sha256": "7b8fc8d6d575294017e735be754144ca338d5b98e6a2456d5c976eff074e2254"
+    },
+    {
+      "path": "scripts/check.ps1",
+      "sha256": "316ecee31817b18ca2336d49b5817f5d80e4003de3292e261551675f07fb06fb"
+    },
+    {
+      "path": "scripts/check_batch_model.py",
+      "sha256": "c26f7b54a83798218ae27fa42df71358c6a3b57ea15032408cd62ad91419cb68"
+    },
+    {
+      "path": "scripts/check_model.py",
+      "sha256": "7d726798221af1f483961087c247e165c63138ab1e67df393696a36c3ec16c5a"
+    },
+    {
+      "path": "scripts/check_query_model.py",
+      "sha256": "016e0502b8510b98c365234eb445ea1211bb29751608e2712bc943fddc10ce5e"
+    },
+    {
+      "path": "scripts/check_task_model.py",
+      "sha256": "8610cc79880a72a659e9be4980a30d0b345870c35e8ad46635718567a787b60a"
+    },
+    {
+      "path": "scripts/create-desktop-shortcut.ps1",
+      "sha256": "30bbfc9e6d30d2ea07375e904f4068c5381b158656dbc7f363c0ae36b7e53a7f"
+    },
+    {
+      "path": "scripts/replay_delivery_demo.py",
+      "sha256": "b904e8ccccf0369dac7312f8e371ba73d018b3b166874ebf0f08029d261d7546"
+    },
+    {
+      "path": "scripts/serve-api.ps1",
+      "sha256": "77539e7b77569a10a700cf97911aeedf5dbfb3d23d67e2f418437d82010b9dec"
+    },
+    {
+      "path": "scripts/setup-desktop.ps1",
+      "sha256": "831b084a961f3d47d09873dc8c810bdab55abb1bacda2261c8e4b8cb74524dc7"
+    },
+    {
+      "path": "scripts/setup.ps1",
+      "sha256": "504e7dee6f183906cf2f1c24492f9acc45943a354f844cdab5a496e3d02c068b"
+    },
+    {
+      "path": "scripts/smoke_api.py",
+      "sha256": "b2c4c15f9fe25ab47888e63fe2fe7ab16c4998614c266eb40f171a3d21a4216b"
+    },
+    {
+      "path": "src/bankagent/__init__.py",
+      "sha256": "ff35665a6ab0135dd288f021e1edc0a85e20b5bbf5a011728a72b960b1d210a4"
+    },
+    {
+      "path": "src/bankagent/agent/__init__.py",
+      "sha256": "ff35665a6ab0135dd288f021e1edc0a85e20b5bbf5a011728a72b960b1d210a4"
+    },
+    {
+      "path": "src/bankagent/agent/agent_graph.py",
+      "sha256": "4212798b1230e196d1ab69503a47e712c216d8a1c42457bc7fc17e54b0e8fb65"
+    },
+    {
+      "path": "src/bankagent/agent/agent_phrasing.py",
+      "sha256": "de184abe199a73d55daabc528d253a5281f3ba40f1694f8bdfba27260f4b6715"
+    },
+    {
+      "path": "src/bankagent/agent/agent_security.py",
+      "sha256": "af004cc3e469ba4930b964f4ea21bdf153deb1d44eb00dd23723bada4ef31960"
+    },
+    {
+      "path": "src/bankagent/agent/agent_understanding.py",
+      "sha256": "eb2abc766589694a63b9d01d56a9b25151a04bab5cfd74d15986e2f1bd2e8b16"
+    },
+    {
+      "path": "src/bankagent/agent/model_providers.py",
+      "sha256": "270ccaef6b59ebb5dc9c88e661d3a4dc7973754e0b8900898ba25794cb85afb8"
+    },
+    {
+      "path": "src/bankagent/agent/query_loop.py",
+      "sha256": "10954a5a11663ea62547237509ba3a3bd46975fc24b0ae30160bed3c01d1a362"
+    },
+    {
+      "path": "src/bankagent/agent/scenarios/__init__.py",
+      "sha256": "309e6c1f94e456795f07f07a1a548614a9febffd60097b4fd05612ae229b325e"
+    },
+    {
+      "path": "src/bankagent/agent/scenarios/balance.py",
+      "sha256": "c65a010aac7482d5937488018a32aa4a318bbd8bbd0f852a97dbd7e92c9a91ac"
+    },
+    {
+      "path": "src/bankagent/agent/scenarios/batch_transfer.py",
+      "sha256": "a59bb12eb56a6a08473576d46ae485ab95df11278a3a4473dbd0a956b44d5caf"
+    },
+    {
+      "path": "src/bankagent/agent/scenarios/bills.py",
+      "sha256": "2c3496a0ced07ba4fa23a05e27f801b4da25eff7c932661557b6816f05f7efbc"
+    },
+    {
+      "path": "src/bankagent/agent/scenarios/card.py",
+      "sha256": "128d4867b66e735c4606b2673032250d64342740114560afaea83e2fe9bfb527"
+    },
+    {
+      "path": "src/bankagent/agent/scenarios/card_deposit.py",
+      "sha256": "ac7e8c4f332278ad096dc39d01b8141371e96adbf3422daec42a162212a53e73"
+    },
+    {
+      "path": "src/bankagent/agent/scenarios/lifecycle.py",
+      "sha256": "7c2cf9731564ad419965e164459739f1447c576cdfaa80b62660831321e2d8a9"
+    },
+    {
+      "path": "src/bankagent/agent/scenarios/onboarding.py",
+      "sha256": "d2f7df4b457f4bb7189a626cb89b984ed6928c6951559d16663853f4b01fee55"
+    },
+    {
+      "path": "src/bankagent/agent/scenarios/payment_limits.py",
+      "sha256": "b8f85aa38b16014e4174efbc98e07657dc4bd5a32b8d96f4db787c4e6608d415"
+    },
+    {
+      "path": "src/bankagent/agent/scenarios/subscription.py",
+      "sha256": "4e9645929d31e632da3d9a8b5773690695bed1aa312d86195a8955fe104e3499"
+    },
+    {
+      "path": "src/bankagent/agent/scenarios/transfer.py",
+      "sha256": "340fe79e1684dc9e5feb5a048c9025667347724cc015061e353eb04747b3b5c3"
+    },
+    {
+      "path": "src/bankagent/agent/scenarios/wealth.py",
+      "sha256": "156dbb6399e4a876745d54840b8dd2c071ec379215a9535206ccc7f654313343"
+    },
+    {
+      "path": "src/bankagent/agent/wealth_interview.py",
+      "sha256": "9ed8e2f4a70a628c9d97f91dc35b75ad526b40f11479f1a6712182d9471fd56f"
+    },
+    {
+      "path": "src/bankagent/api/__init__.py",
+      "sha256": "138084b500c101735b372a083f468e6626ac5746388f3cb523e03e81af990662"
+    },
+    {
+      "path": "src/bankagent/api/contracts.py",
+      "sha256": "942425a317ecd64ceddfaf8e100834dd80a3eb8f81438f58b5f4d65bc150d6e8"
+    },
+    {
+      "path": "src/bankagent/api/credentials.py",
+      "sha256": "4e4be90c3a328b936497d140c275c6e24cd0c473cd7e3a27e418507a34e35276"
+    },
+    {
+      "path": "src/bankagent/api/events.py",
+      "sha256": "3e7d1dea08f249edc62a764c5c9a37de5e42f5632e321b1696670706ca9d2bad"
+    },
+    {
+      "path": "src/bankagent/api/forms.py",
+      "sha256": "4590694d12c59e9d20ce97b6aa7aba3cedd912deb674d3939ea52b1590258750"
+    },
+    {
+      "path": "src/bankagent/api/login.py",
+      "sha256": "3ae1855cb980b96ad28e44b66ec329aca458832883b1e1be6b04153909c4f16f"
+    },
+    {
+      "path": "src/bankagent/api/mfa.py",
+      "sha256": "6ca270583a6a35743ff01692b873ba8249ed8f62227198a8799ec9d011aff2bf"
+    },
+    {
+      "path": "src/bankagent/api/server.py",
+      "sha256": "ec5e9a99db98d45082a8fbb08e9af88eca29b3149f0db201b8035fd22c714850"
+    },
+    {
+      "path": "src/bankagent/api/session.py",
+      "sha256": "6fad7b39988e93b1a3cae6ae2c27bc055475125fefce4b0fe3d8e5df75026d97"
+    },
+    {
+      "path": "src/bankagent/banking/__init__.py",
+      "sha256": "ff35665a6ab0135dd288f021e1edc0a85e20b5bbf5a011728a72b960b1d210a4"
+    },
+    {
+      "path": "src/bankagent/banking/bank_backend.py",
+      "sha256": "33c75803d9a09965ee52ea9f319a110d80f7826eda9369297115bda9bef65259"
+    },
+    {
+      "path": "src/bankagent/banking/bank_types.py",
+      "sha256": "5a67e9c8b3bf8b3e07beacba4d02ff7cacba2f1a48c68333ad66551a3ec9acc0"
+    },
+    {
+      "path": "src/bankagent/banking/card_numbers.py",
+      "sha256": "c3ccd5ebde4948ffec1d36a0a551ae62c1b016f37ba99736b305c4d40f73b0ae"
+    },
+    {
+      "path": "src/bankagent/banking/data/__init__.py",
+      "sha256": "c068a4e00b1e7cd9b827834c669b74cb2a2c958c3a1ec0fd9af768725c6465ff"
+    },
+    {
+      "path": "src/bankagent/banking/data/generator.py",
+      "sha256": "c4f38a599d14b8a01f8bd9ab7f4b1b4406ccefac443ea038f5e0193f49022be5"
+    },
+    {
+      "path": "src/bankagent/banking/data/validate.py",
+      "sha256": "a593e88919e413b50149d9c8ee09115b7fe068bbbd9cdcdb0277b5c6e59c45b3"
+    },
+    {
+      "path": "src/bankagent/banking/lifecycle.py",
+      "sha256": "6c3ce2e002f4c860e08273d5d49b3516874b9d06d65d2745bc1caa955d3617f0"
+    },
+    {
+      "path": "src/bankagent/banking/storage.py",
+      "sha256": "e20abab889ab9d5e766d1223ecf17b8b27971240b6c2a5df5a85791bcdb26033"
+    },
+    {
+      "path": "src/bankagent/banking/wealth.py",
+      "sha256": "a9d47c09059e0ab11106b6755238bbd5927181b4408ce06eef4edfe5d2afb8b7"
+    },
+    {
+      "path": "src/bankagent/banking/wealth_ranking.py",
+      "sha256": "ca5323975993b3ed82b5ccbc75b01d94cdfba95f33464db4be5b4dc56951d825"
+    },
+    {
+      "path": "start-desktop-preview.cmd",
+      "sha256": "436ae9cafce94be841625bef4ac912c51c64231c19deea8ee19080694525c357"
+    },
+    {
+      "path": "start-desktop.cmd",
+      "sha256": "f386a43248de390d15618dd70f3a0a7cd88c5c7630f829d15b294371b93dd32a"
+    },
+    {
+      "path": "tests/conftest.py",
+      "sha256": "b595760a36afdaa343f61ca356e3ec2c300ffae80e42442b26c12304aaff4817"
+    },
+    {
+      "path": "tests/mfa_support.py",
+      "sha256": "95256f69b38d1047669b3c2f17b6fde4f00d839d81fd00045c3082433016f9a1"
+    },
+    {
+      "path": "tests/test_account_lifecycle.py",
+      "sha256": "92db1834b708518ad4b287188c6acf3f6ce05ae504ed3581fc1923fcc9593539"
+    },
+    {
+      "path": "tests/test_agent_graph.py",
+      "sha256": "ddd2a729d37b53005cf72768251c04af5b071cb433cde045bbd591f763362c07"
+    },
+    {
+      "path": "tests/test_agent_security.py",
+      "sha256": "666e9f6a066c79752db9e7caeb26ec5beea8f63003d453683d7e5c48cf5470ac"
+    },
+    {
+      "path": "tests/test_api_contracts.py",
+      "sha256": "48dd62ae9d4fa179fe7dd466d1281be3dbdd7d4cffd6cd44033880b18f253e52"
+    },
+    {
+      "path": "tests/test_api_http.py",
+      "sha256": "d2126271a146e9c2be325ecafeba222e10bebfbb5b9b1ce30fd46ff2fcf9094f"
+    },
+    {
+      "path": "tests/test_api_transfer_retry.py",
+      "sha256": "9847ff26f03379d1256bc74005100650bc175b39b1c0054ba87d0f692abd867c"
+    },
+    {
+      "path": "tests/test_assistant_space.py",
+      "sha256": "7468763e738cc3842c395e4269954c67270f2c7f3a340c15ee5e6e10430dc01a"
+    },
+    {
+      "path": "tests/test_bank_backend.py",
+      "sha256": "cb5e8e713412697dd1c228d937bf4dbcad3ade9ae038f6d874f15d34554cd19f"
+    },
+    {
+      "path": "tests/test_bank_forms.py",
+      "sha256": "d0e1113924eab123e8fdb4ae26e91ed1dc4233828b5d978c966b970b1e0242ae"
+    },
+    {
+      "path": "tests/test_bank_types.py",
+      "sha256": "305508e67b4273db1cdd42726159db711f131b91b643710c6a6ef41ab36d9432"
+    },
+    {
+      "path": "tests/test_batch_transfer.py",
+      "sha256": "92875a3b9138bf8181599f79a364c3ad85f7d2eaff459116ec090bc2e2be861a"
+    },
+    {
+      "path": "tests/test_bills_scenario.py",
+      "sha256": "26dc2730f00d035150570b958086d4a07ecae5d695b85bb364590a3546b77ef2"
+    },
+    {
+      "path": "tests/test_card_account_migration.py",
+      "sha256": "54ad87276bb50d8d5677ab5b3fafd43d506ae9f3dc225e3b7263d7c7c58f82e3"
+    },
+    {
+      "path": "tests/test_card_backend.py",
+      "sha256": "b3f997e07767935599520e7d9f252b7d6e5ced9d19fb140ef0ec695ab022cd29"
+    },
+    {
+      "path": "tests/test_card_funding.py",
+      "sha256": "025c6001489abb1a6d7d8e8cecc09ca8bb9da4419a0b943aa2edbf80a6cdfc47"
+    },
+    {
+      "path": "tests/test_card_number_transfer.py",
+      "sha256": "4358a9477acb5fc989c7ad511e9d6c6b7ed532443cfc9dafc760bc4032917d1d"
+    },
+    {
+      "path": "tests/test_card_payment_form.py",
+      "sha256": "a8916f0725b23c92443c2c48f1abb8edcca3644beb5f1a98075762f055d0872d"
+    },
+    {
+      "path": "tests/test_card_scenario.py",
+      "sha256": "6fd7ab9446433dd3e38e97d8651b151564ecd31951a2a99fbaf81fdbf8925e0e"
+    },
+    {
+      "path": "tests/test_chat_view.py",
+      "sha256": "3adcc31837f2eaa157c316f610097cbefae6d9c120513dd5158afbad85b1e6a9"
+    },
+    {
+      "path": "tests/test_clarification.py",
+      "sha256": "f3108ff88949baae765f3fa9f508a6d51042cdf1956541a791453f10df53bf45"
+    },
+    {
+      "path": "tests/test_conversation_memory.py",
+      "sha256": "97913051b325aef9c648c506a1c1a28f80bb5047dbcba467cee066c68327ecf9"
+    },
+    {
+      "path": "tests/test_customer_mfa.py",
+      "sha256": "e2186afd5f6b0e0e6cc263a02408c35a9d2efb4a07a724bdccede0e31ec13e30"
+    },
+    {
+      "path": "tests/test_customer_onboarding.py",
+      "sha256": "1420badcffbc624ef076eb175dc1ce96d55b95607f63b2ea5b36a91dc8cba99c"
+    },
+    {
+      "path": "tests/test_demo_customers.py",
+      "sha256": "4bfc6096dd382c1fc2afbc8c668a467eea7117887a979c6bac57e5c371d5abcc"
+    },
+    {
+      "path": "tests/test_demo_data.py",
+      "sha256": "fea5755e9e4a9245ffd40589ab91e2a5e72a848a55ec7794c59ad34eb20038ad"
+    },
+    {
+      "path": "tests/test_demo_verification.py",
+      "sha256": "7093330bfa779def6e46b3151be99c8f8418ca620f933a74152c743de6d202b3"
+    },
+    {
+      "path": "tests/test_desktop.py",
+      "sha256": "9d70ccc33ce2ca0864fb4d086079f86187d60d583cf90eb8addab4b3ba4b279e"
+    },
+    {
+      "path": "tests/test_desktop_batch.py",
+      "sha256": "9c6b6e72e7b6a07aacc418d28cda82c69f2b75c2471bdedfa369a6cabaad85b1"
+    },
+    {
+      "path": "tests/test_desktop_card_transfer.py",
+      "sha256": "e99b12acfa9315d198ac659d0659c408351f4bdc7173827c2900123d81f84805"
+    },
+    {
+      "path": "tests/test_desktop_customers.py",
+      "sha256": "e7ef3c508e3099de3f1ff1f6820d3860fda5ec53041eec9b2beb337ac1db24ad"
+    },
+    {
+      "path": "tests/test_desktop_entry.py",
+      "sha256": "73d8443304d3448a98209d5060a98b7336d2ed10f6bb69254fea4271cfadf1cf"
+    },
+    {
+      "path": "tests/test_desktop_form_edit.py",
+      "sha256": "6dd5b2be00bdac80f0a6dd3b8dc9223273a112a4cf9a764645940394b745aede"
+    },
+    {
+      "path": "tests/test_desktop_lifecycle.py",
+      "sha256": "1aef2c4e0c761456924353e5375e53798a75cbfb66e4caf3c1b4c2c23583cd27"
+    },
+    {
+      "path": "tests/test_desktop_login.py",
+      "sha256": "60b93a15ac005e2baad00fc265a18f6a0acf261e62e1447b3c4858c79fc3924c"
+    },
+    {
+      "path": "tests/test_desktop_mfa.py",
+      "sha256": "46a76c9328f2bdf7bdafc15669cd5a871d5a6e7a4cc1bce57c253cae89373126"
+    },
+    {
+      "path": "tests/test_desktop_onboarding.py",
+      "sha256": "1e2704a9c6d4aadb58c791cc62de08ff7d011b47f5349ccd7f2810a1e2ef3fd2"
+    },
+    {
+      "path": "tests/test_desktop_preview.py",
+      "sha256": "205839a794a81a58652a08ac7be30b6c8dbb7e9007f83360cbd88d65aeedcf04"
+    },
+    {
+      "path": "tests/test_desktop_startup.py",
+      "sha256": "abcb4d61251d650257599e3120c626f23eac2201a3e6d378cffed5ac613ecef0"
+    },
+    {
+      "path": "tests/test_desktop_task_loop.py",
+      "sha256": "bced99d1ab47796919c9920f32bfa6fe2a7c58914b1ee357e16b5b66050b1d5f"
+    },
+    {
+      "path": "tests/test_desktop_transfer.py",
+      "sha256": "c2b556ab2dceaa4e223a6b702e1700c30ea4c67f59db59fda94b278dcaa8e83c"
+    },
+    {
+      "path": "tests/test_desktop_verification.py",
+      "sha256": "c4e3976ace363d08ffa6702a3c18357eb8caec106f22522844522ea7d1c7cd6c"
+    },
+    {
+      "path": "tests/test_desktop_wealth.py",
+      "sha256": "c7c84ed4b68d812555d74101d49342c6ba593ef08e4a45e21de7c6ecf3c24675"
+    },
+    {
+      "path": "tests/test_desktop_window.py",
+      "sha256": "91e44700ee4d8932b5630c7ab9adca3aa9f2541888708b61908bcb6c0f8deaaf"
+    },
+    {
+      "path": "tests/test_frozen_transfer.py",
+      "sha256": "64ce8bccb69a147a0da4efe6cba4e9a52179456e77801ee9bed68da1da342151"
+    },
+    {
+      "path": "tests/test_funds_chain.py",
+      "sha256": "735549a1f788b336f9054e069aac73fe1ced9f3e20722df8d13f332e1580f8e9"
+    },
+    {
+      "path": "tests/test_ledger_page.py",
+      "sha256": "ece427381317ca7be33efdec9da8995cd7cd9400146283bf94543ee99122979e"
+    },
+    {
+      "path": "tests/test_lifecycle_api.py",
+      "sha256": "0491a931c5c696bb45be3fc01c509791191d65c5bb2dbd1f5905f02d34aaad30"
+    },
+    {
+      "path": "tests/test_local_credentials.py",
+      "sha256": "6e71f8b1d47ed95998b1c0429ed19837e1abe90855cb52c913901115d1875195"
+    },
+    {
+      "path": "tests/test_local_login.py",
+      "sha256": "7ff28773a195dde11177ea55d5ed9e432cab81b87cfd2c376c709b1e88faa85e"
+    },
+    {
+      "path": "tests/test_model_boundary.py",
+      "sha256": "ca128c606427a221eb4f9a0e4202c7eef87ffd7c14ff79669abc36dfcae211a4"
+    },
+    {
+      "path": "tests/test_model_provider.py",
+      "sha256": "2bbb83a59e060a5b448776fec7f26b973b196f6ca6d5fe61b87dd3df57fc0377"
+    },
+    {
+      "path": "tests/test_persistence.py",
+      "sha256": "9230d274bb3d10ddf5ea9dcd439d6dca3b8b3161e0f8a6e9e3e0ff742ac27b4e"
+    },
+    {
+      "path": "tests/test_phrasing.py",
+      "sha256": "5827ad0dd497ac9efe7cbf3dbb63d4eb71f6b5c4796df707f1d65a7721d7ba7f"
+    },
+    {
+      "path": "tests/test_query_loop.py",
+      "sha256": "ab3e7feae0ae899cb3b41164cc48feb1dac86f7c174ad5aaa5ea1932a7583a4e"
+    },
+    {
+      "path": "tests/test_rejection_explanation.py",
+      "sha256": "f33f9d7691f20f71ca19632bbebbe5077863eb06ac302a4a0ca3f2c7e207ba0a"
+    },
+    {
+      "path": "tests/test_scenario_confirmation.py",
+      "sha256": "ea80b998a2bf61724b0bf36eae661d7d97c59df5a610f3c8dbcc313ae1e4185d"
+    },
+    {
+      "path": "tests/test_scenario_registry.py",
+      "sha256": "e41bf62f02352e1f18b6343a50513c952df14a875f7e0d78634577dcc06bb4ca"
+    },
+    {
+      "path": "tests/test_scenario_review.py",
+      "sha256": "221eebab3b989187b08efd97d94e947930baf747dae12b4cbfd5d289514d9b83"
+    },
+    {
+      "path": "tests/test_security_backend_integration.py",
+      "sha256": "6da9487516d3c0e9f553da98555a5141312b23af2b1e666e5cf7705f4256afef"
+    },
+    {
+      "path": "tests/test_subscription_backend.py",
+      "sha256": "79f33319cace4befe1f6db2b6fbcca039af39fecc23044bda23f19079986f109"
+    },
+    {
+      "path": "tests/test_subscription_scenario.py",
+      "sha256": "5443abec5924c3bb23e58bea61b756f9d98f90dce31b8ec503731e70f276f13b"
+    },
+    {
+      "path": "tests/test_task_loop.py",
+      "sha256": "be00e48b98c0f23687e13e8fd65f1229d2a338323935dfe26c8b600a943a52e3"
+    },
+    {
+      "path": "tests/test_transfer_scenario.py",
+      "sha256": "fd515e26bab225c12cad00e0530ae670f07c1aacfa939dbdeff12fe5303ee18a"
+    },
+    {
+      "path": "tests/test_transfers_and_limits.py",
+      "sha256": "114ef9e7b9ce4935de16299415bf699aa0377c5f6f20247554ce985441e3ff74"
+    },
+    {
+      "path": "tests/test_wealth.py",
+      "sha256": "0af41b3843417b1c49baffe4f5d315936a4ad1af6d5bc32ca1cd111bb2bbe321"
+    },
+    {
+      "path": "tests/test_wealth_catalog.py",
+      "sha256": "71887cfcfbf8deecbe99feec81409279e5b7d81fbc02d3fbbed762161a172d2f"
+    },
+    {
+      "path": "tests/test_wealth_chat.py",
+      "sha256": "9e432aafeddf33db508a9bdd0221a17904ed0a169e35f09f1f0f22e08ba01c40"
+    },
+    {
+      "path": "tests/test_wealth_disclosures.py",
+      "sha256": "f870ca5a071e800c1271fafdfecfa90ec084e22f41dad489632aefb1cd7e3a61"
+    },
+    {
+      "path": "tests/test_wealth_interview.py",
+      "sha256": "886a52214073c9a0b04b8066b64e1d6363f3ac14c66105472a2210934d14327b"
+    },
+    {
+      "path": "tests/test_wealth_onboarding.py",
+      "sha256": "5e6ffeba7525273e936277f06e1f276db0e25ce51f4362b8a3c373d180c0f67c"
+    },
+    {
+      "path": "tests/test_wealth_ranking.py",
+      "sha256": "574a2c036d4bbfec97aa73384989844d6a059caa006d19603ef5b6d34995333d"
+    },
+    {
+      "path": "tests/test_workbench_entry.py",
+      "sha256": "e5f8a9d375318956f2db068f3242d48dd95b38d4b0f40df466634836d01d7f94"
+    }
+  ]
+}
